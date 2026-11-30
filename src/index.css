@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { font-family: 'DM Sans', sans-serif; color: #f5f1eb; background: #101116; font-synthesis: none; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; background: radial-gradient(ellipse at 12% 8%, rgba(180,161,214,.12), transparent 35%), radial-gradient(ellipse at 88% 38%, rgba(138,197,196,.10), transparent 32%), #101116; }
+button, input { font: inherit; }
+.glass { background: rgba(28,29,38,.78); border: 1px solid rgba(255,255,255,.11); backdrop-filter: blur(22px); box-shadow: 0 20px 70px rgba(0,0,0,.18); }
+::selection { background: rgba(233,173,112,.35); }
