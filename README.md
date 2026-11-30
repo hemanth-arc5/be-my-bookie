@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Be My Bookie
 
 A lo-fi city discovery and booking app. Front end: plain HTML/CSS/JS (no build step).
@@ -72,3 +73,6 @@ Tests for the server rules: `cd supabase/functions/_shared && node --experimenta
 - Listings are still the mock array in `app.js`; prices are mirrored in the `experiences` table. Fetch listings from Supabase to keep one source.
 - Dates are demo labels ("Sat, 29 Nov"); use real timestamps for production.
 - Refunds for `refund_due` bookings, password reset and booking cancellation are not implemented.
+=======
+# be-mybookie
+>>>>>>> 14c2cb8bb91c723e4436d39521d6b95833f9771d
