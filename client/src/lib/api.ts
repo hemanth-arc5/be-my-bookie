@@ -1,0 +1,3 @@
+const API_URL = (import.meta.env.VITE_API_URL || '').replace(/\/$/, '');
+const request = async (path:string, options:RequestInit={}) => { const res=await fetch(`${API_URL}/api${path}`,{...options,headers:{'Content-Type':'application/json',...(options.headers||{})}}); const data=await res.json(); if(!res.ok) throw new Error(data.error||'Something went wrong'); return data; };
+export const api={events:(params='')=>request(`/events${params}`),bookings:(email:string)=>request(`/bookings?email=${encodeURIComponent(email)}`),create:(body:unknown)=>request('/bookings',{method:'POST',body:JSON.stringify(body)}),cancel:(id:string,email:string)=>request(`/bookings/${id}/cancel`,{method:'POST',body:JSON.stringify({email})})};
